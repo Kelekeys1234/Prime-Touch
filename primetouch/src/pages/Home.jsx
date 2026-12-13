@@ -3,8 +3,6 @@ import QuoteButton from '../components/QuoteButton.jsx'
 import { EMAIL, EMAIL_LABEL, PHONE, PHONE_LABEL } from '../data/site.js'
 import residential from '../assets/flyer-residential.jpg'
 import commercial from '../assets/flyer-commercial.jpg'
-import deep from '../assets/flyer-deep-clean.jpg'
-import tenancy from '../assets/flyer-tenancy.jpg'
 import moving from '../assets/flyer-moving.jpg'
 import lawnSnow from '../assets/flyer-lawn-snow.jpg'
 import leaves from '../assets/flyer-leaves.jpg'
@@ -13,8 +11,6 @@ import heroArtwork from '../assets/primetouch-home-hero.jpeg'
 const services = [
   { label: 'Residential Cleaning', title: <>Residential<br />Cleaning</>, image: residential, icon: '⌂' },
   { label: 'Commercial Cleaning', title: <>Commercial<br />Cleaning</>, image: commercial, icon: '▦' },
-  { label: 'Deep Cleaning', title: <>Deep<br />Cleaning</>, image: deep, icon: '⌕' },
-  { label: 'End of Tenancy Cleaning', title: <>End of Tenancy<br />Cleaning</>, image: tenancy, icon: '✧' },
   { label: 'Moving Services', title: <>Moving<br />Services</>, image: moving, icon: '▰' },
   { label: 'Lawn Care and Snow Removal', title: <>Lawn Care &amp;<br />Snow Removal</>, image: lawnSnow, icon: '❋' },
 ]
