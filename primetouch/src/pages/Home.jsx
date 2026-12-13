@@ -27,6 +27,7 @@ export default function Home() {
   return (
     <main className="flyer-site">
       <section className="flyer-hero flyer-hero-art">
+        <h1 className="sr-only">Cleaning Services in Edmonton, Alberta</h1>
         <img
           src={heroArtwork}
           alt="PrimeTouch cleaning team working in a bright home"
@@ -38,11 +39,20 @@ export default function Home() {
         />
       </section>
 
+      <section className="home-local-copy">
+        <div className="wrap">
+          <h2>Trusted Cleaning &amp; Home Services in Edmonton</h2>
+          <p>PRIMETOUCH Cleaning &amp; Home Services Ltd. helps make homes, workplaces and rental properties cleaner and more welcoming across Edmonton and surrounding communities. When comparing cleaning companies in Edmonton or searching for cleaning services near you, our team can discuss residential cleaning, deep cleaning, commercial cleaning and short-term rental turnovers to find an option suited to your space.</p>
+          <p>We also offer moving-related cleaning and support, lawn care and snow removal. Tell us about your property and the service you need to request a quote.</p>
+          <Link to="/services">Explore our Edmonton cleaning and home services</Link>
+        </div>
+      </section>
+
       <section className="flyer-services" aria-label="PrimeTouch cleaning services">
         <div className="flyer-tiles">
           {services.map((service, index) => (
             <Link className="flyer-tile" to="/services" reloadDocument key={index} aria-label={`Learn about ${service.label}`}>
-              <span className="flyer-photo"><img src={service.image} alt="" /></span>
+              <span className="flyer-photo"><img src={service.image} alt={`${service.label} in Edmonton`} loading="lazy" /></span>
               <span className="flyer-symbol" aria-hidden="true">{service.icon}</span>
               <span className="flyer-tile-title">{service.title}</span>
             </Link>
@@ -55,7 +65,7 @@ export default function Home() {
       </section>
 
       <section className="flyer-contact">
-        <img className="flyer-leaves" src={leaves} alt="" />
+        <img className="flyer-leaves" src={leaves} alt="Decorative green leaves" loading="lazy" />
         <QuoteButton className="flyer-quote"><span>☎</span><b>CONTACT US FOR A<br /><strong>FREE QUOTE</strong></b></QuoteButton>
         <div className="flyer-contact-details">
           <a href={`tel:${PHONE.replace(/-/g, '')}`}><span>☎</span> {PHONE_LABEL}</a>

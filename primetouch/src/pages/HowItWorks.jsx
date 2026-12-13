@@ -13,6 +13,8 @@ export default function HowItWorks() {
     <section className="page">
       <div className="wrap">
         <h1>How It Works</h1>
+        <h2>Getting a cleaning or home services quote in Edmonton</h2>
+        <p className="lead">Tell us about your Edmonton property and the service you need. We will review your request and discuss the details before scheduling.</p>
         <div className="steps">
           {steps.map(([title, text], i) => (
             <div className="step" key={title}>

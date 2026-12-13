@@ -9,6 +9,7 @@ import Services from './pages/Services.jsx'
 import HowItWorks from './pages/HowItWorks.jsx'
 import FAQ from './pages/FAQ.jsx'
 import Contact from './pages/Contact.jsx'
+import SEO from './components/SEO.jsx'
 
 export default function App() {
   const { pathname } = useLocation()
@@ -16,6 +17,7 @@ export default function App() {
   return (
     <>
       <ScrollToTop />
+      <SEO pathname={pathname} />
       <Header />
       <Routes>
         <Route path="/" element={<Home />} />

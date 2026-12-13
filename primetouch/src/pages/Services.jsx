@@ -20,7 +20,7 @@ function ServiceDetails({ description, items }) {
   return (
     <div className="service-details-content">
       {description && <p>{description}</p>}
-      <p><strong>Included services:</strong></p>
+      <p><strong>Included services</strong></p>
       <ul>{items.map((item) => <li key={item}>{item}</li>)}</ul>
       <QuoteButton>Request a Quote</QuoteButton>
     </div>
@@ -31,16 +31,16 @@ export default function Services() {
   return (
     <section className="page">
       <div className="wrap">
-        <h1>Our Services</h1>
-        <p className="lead">Professional cleaning and home services for every kind of space.</p>
+        <h1>Cleaning &amp; Home Services in Edmonton</h1>
+        <p className="lead">Explore cleaning services in Edmonton for homes, businesses and rental properties, plus the home services offered by PRIMETOUCH.</p>
 
         <div className="service-accordion">
           <details>
-            <summary>Cleaning Services</summary>
+            <summary><h2>Cleaning Services in Edmonton</h2></summary>
             <div className="service-subcategories">
               {cleaningServices.map((service) => (
                 <details key={service.title}>
-                  <summary>{service.icon} {service.title}</summary>
+                  <summary><h3>{service.icon} {service.title} in Edmonton</h3></summary>
                   <ServiceDetails description={service.description} items={service.items} />
                 </details>
               ))}
@@ -48,17 +48,17 @@ export default function Services() {
           </details>
 
           <details>
-            <summary>Moving Services</summary>
+            <summary><h2>Moving Services</h2></summary>
             <ServiceDetails description={movingService?.description} items={movingService?.items ?? []} />
           </details>
 
           <details>
-            <summary>🌿 Lawn Care</summary>
+            <summary><h2>🌿 Lawn Care in Edmonton</h2></summary>
             <ServiceDetails items={lawnCareItems} />
           </details>
 
           <details>
-            <summary>❄️ Snow Removal</summary>
+            <summary><h2>❄️ Snow Removal in Edmonton</h2></summary>
             <ServiceDetails items={snowRemovalItems} />
           </details>
         </div>

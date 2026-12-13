@@ -7,6 +7,7 @@ export default function FAQ() {
     <section className="page">
       <div className="wrap" style={{ maxWidth: 860 }}>
         <h1>Frequently Asked Questions</h1>
+        <h2>Cleaning Services in Edmonton: Common Questions</h2>
         <br />
         {faqs.map(([question, answer]) => (
           <details key={question} className={question === 'Do I need to provide cleaning supplies?' ? 'faq-cleaning-options' : undefined}>
@@ -32,7 +33,7 @@ export default function FAQ() {
           </details>
         ))}
         <details>
-          <summary>Areas We Serve</summary>
+          <summary><h3>Areas We Serve in Edmonton and Nearby Communities</h3></summary>
           <p>Areas We Serve – Edmonton and Surrounding Communities</p>
           <p>We proudly serve Edmonton and the surrounding communities, including:</p>
           <ul>

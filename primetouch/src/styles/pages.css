@@ -17,6 +17,7 @@ details.faq-cleaning-options .btn{margin-top:18px}
 .faq-contact-actions>a:not(.btn){color:var(--navy);font-weight:600;text-decoration:none;overflow-wrap:anywhere}
 .faq-contact-actions>a:not(.btn):hover{color:#9b7623;text-decoration:none}
 .service-accordion{max-width:860px;margin-top:28px}
+.service-accordion summary h2,.service-accordion summary h3{display:inline;font-size:inherit;margin:0;color:inherit}.service-accordion summary h2{font-size:19px}.service-accordion summary h3{font-size:16px}
 .service-subcategories{margin-top:14px}
 .service-subcategories details{background:rgba(255,255,255,.62);border:1px solid rgba(7,59,44,.12)}
 .service-details-content{padding-top:2px}
